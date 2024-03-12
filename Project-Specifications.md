@@ -79,7 +79,9 @@ session with a demonstrator.
 <img width="591" alt="Screenshot 2024-03-12 at 17 46 17" src="https://github.com/AngelosLeEpic/Team_24_Programming-project/assets/66336643/91afd80f-6c63-45df-a032-6ac239b341c3">
 5. Assessment Weighting
 The project is assessed throughout the second half of the semester and has a total weighting of 80% of the final mark.
+
 <img width="591" alt="Screenshot 2024-03-12 at 17 46 44" src="https://github.com/AngelosLeEpic/Team_24_Programming-project/assets/66336643/60cb9254-2599-45d0-acab-e63b072dcc6a">
+
 6. Frequently Asked Questions.
 - You may use multiple tables. You may use additional datasets. You may pre-process your data into files.
 - You may not use an alternative development environment (IDE) without permission. Such permission will only be granted
