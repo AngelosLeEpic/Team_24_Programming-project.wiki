@@ -1,4 +1,4 @@
-1. Goal
+1. **Goal**
 The goal of the project is to construct an application to explore data relating to commercial flights. We will use a public
 dataset of one month of flights from the US Bureau of Transportation Statistics. The application will read in data from a
 file “flights.csv”, render it, and allow the user to interact with it. The data will take the format of comma separated values,
@@ -27,7 +27,7 @@ ArrTime – Actual arrival time.
 Cancelled – Cancelled Flight indicator (1=yes). Diverted – Diverted Flight indicator (1=yes).
 Distance – Distance between airports in miles.
 Fields may be empty (e.g. cancelled flights), so it is best to program defensively.
-2. Structure
+2. **Structure**
 The program will contain the following components:
 - code to read in the data from a file and place it in classes.
 o Processing provides both loadBytes and loadStrings commands. The split method should also be
@@ -49,7 +49,7 @@ barchart, a 2D or 3D representation of flights, or more complex visualisations s
 o Selecting what data is to be displayed (the query), the airport, airline, date range, etc
 - code to put everything together
 o You are advised to have an outline of this as early as possible (first week of project).
-3. Assessment
+3. **Assessment**
 The project marks will be allocated according to both your individual effort and the group performance. This is a group
 project, and part of the project is to manage the group effort.
 Each individual will receive a mark based on their Team’s performance and their own contribution. If you make no
@@ -79,13 +79,13 @@ session with a demonstrator.
 
 <img width="591" alt="Screenshot 2024-03-12 at 17 46 17" src="https://github.com/AngelosLeEpic/Team_24_Programming-project/assets/66336643/91afd80f-6c63-45df-a032-6ac239b341c3">
 
-5. Assessment Weighting
+5. **Assessment Weighting**
 The project is assessed throughout the second half of the semester and has a total weighting of 80% of the final mark.
 
 
 <img width="591" alt="Screenshot 2024-03-12 at 17 46 44" src="https://github.com/AngelosLeEpic/Team_24_Programming-project/assets/66336643/60cb9254-2599-45d0-acab-e63b072dcc6a">
 
-6. Frequently Asked Questions.
+6. **Frequently Asked Questions.**
 - You may use multiple tables. You may use additional datasets. You may pre-process your data into files.
 - You may not use an alternative development environment (IDE) without permission. Such permission will only be granted
 if all team members indicate they are happy to do so, and I am convinced that all team members are fully engaged with the
