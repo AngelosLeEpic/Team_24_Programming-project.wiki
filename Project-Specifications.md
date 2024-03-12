@@ -76,7 +76,9 @@ goes beyond the original project brief. You must include a section detailing the
 include a full git history.
 You will present your project with a 3 minute video and attend the lab in the last week of term for a Question and Answer
 session with a demonstrator.
+
 <img width="591" alt="Screenshot 2024-03-12 at 17 46 17" src="https://github.com/AngelosLeEpic/Team_24_Programming-project/assets/66336643/91afd80f-6c63-45df-a032-6ac239b341c3">
+
 5. Assessment Weighting
 The project is assessed throughout the second half of the semester and has a total weighting of 80% of the final mark.
 
