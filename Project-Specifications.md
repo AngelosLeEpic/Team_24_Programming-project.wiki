@@ -9,46 +9,46 @@ Each entry appears on a new line. Varying size datasets will be available from l
 datasets to add additional data such as country names. A full description of the fields, and the ability to download further
 months of data is available at
 https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGK&QO_fu146_anzr=b0-gvzr
-FlightDate – The date of the flight in yyyymmdd format – you may ignore the hours and minutes (which are zero).
-IATA_Code_Marketing_Airline – Code to identify the carrier e.g. AA.
-Flight_Number_Marketing_Airline – The flight number (combine with the carrier code to obtain the usual format).
-Origin - Origin Airport (text string).
-OriginCityName - Origin Airport, City Name (text string).
-OriginState – Origin Airport, State Code (text string).
-OriginWac – Origin Airport, World Area Code (integer, see separate lookup table to map numbers to countries).
-Dest - Destination Airport (text string)
-DestCityName - Destination Airport, City Name (text string).
-DestState - Destination Airport, State Code (text string).
-DestWac - Destination Airport, World Area Code (integer, see separate lookup table to map numbers to countries).
-CRSDepTime – Scheduled departure time (hhmm)
-DepTime – Actual departure time (hhmm)
-CRSArrTime – Scheduled arrival time.
-ArrTime – Actual arrival time.
-Cancelled – Cancelled Flight indicator (1=yes). Diverted – Diverted Flight indicator (1=yes).
-Distance – Distance between airports in miles.
-Fields may be empty (e.g. cancelled flights), so it is best to program defensively.
+* FlightDate – The date of the flight in yyyymmdd format – you may ignore the hours and minutes (which are zero).
+* IATA_Code_Marketing_Airline – Code to identify the carrier e.g. AA.
+* Flight_Number_Marketing_Airline – The flight number (combine with the carrier code to obtain the usual format).
+* Origin - Origin Airport (text string).
+* OriginCityName - Origin Airport, City Name (text string).
+* OriginState – Origin Airport, State Code (text string).
+* OriginWac – Origin Airport, World Area Code (integer, see separate lookup table to map numbers to countries).
+* Dest - Destination Airport (text string)
+* DestCityName - Destination Airport, City Name (text string).
+* DestState - Destination Airport, State Code (text string).
+* DestWac - Destination Airport, World Area Code (integer, see separate lookup table to map numbers to countries).
+* CRSDepTime – Scheduled departure time (hhmm)
+* DepTime – Actual departure time (hhmm)
+* CRSArrTime – Scheduled arrival time.
+* ArrTime – Actual arrival time.
+* Cancelled – Cancelled Flight indicator (1=yes). Diverted – Diverted Flight indicator (1=yes).
+* Distance – Distance between airports in miles.
+* Fields may be empty (e.g. cancelled flights), so it is best to program defensively.
 2. **Structure**
 The program will contain the following components:
 - code to read in the data from a file and place it in classes.
-o Processing provides both loadBytes and loadStrings commands. The split method should also be
+* Processing provides both loadBytes and loadStrings commands. The split method should also be
 helpful.
-o A simple (although not particularly efficient) solution would be to define a DataPoint class which
+* A simple (although not particularly efficient) solution would be to define a DataPoint class which
 represents a single flight. There would be one instance of the class for each entry in the input file.
-o You may wish to store the data in a format which is more efficient to access.
+* You may wish to store the data in a format which is more efficient to access.
 - code to select a subset of this data.
-o Not all the data will be shown on the screen at one time, and so a set of queries must be defined in your
+* Not all the data will be shown on the screen at one time, and so a set of queries must be defined in your
 code. At a minimum, the following queries should be implemented:
-§ Flights associated with a particular airport.
-§ Flights within a certain date range
-§ Flights sorted by lateness
+* Flights associated with a particular airport.
+* Flights within a certain date range
+* Flights sorted by lateness
 - code to draw the data to the screen.
-o The results of each query will need to drawn on the screen.
-o You are encouraged to use graphical representations where appropriate (eg. some data could be on a
+* The results of each query will need to drawn on the screen.
+* You are encouraged to use graphical representations where appropriate (eg. some data could be on a
 barchart, a 2D or 3D representation of flights, or more complex visualisations such as heatmaps).
 - code to handle user commands.
-o Selecting what data is to be displayed (the query), the airport, airline, date range, etc
+* Selecting what data is to be displayed (the query), the airport, airline, date range, etc
 - code to put everything together
-o You are advised to have an outline of this as early as possible (first week of project).
+* You are advised to have an outline of this as early as possible (first week of project).
 3. **Assessment**
 The project marks will be allocated according to both your individual effort and the group performance. This is a group
 project, and part of the project is to manage the group effort.
